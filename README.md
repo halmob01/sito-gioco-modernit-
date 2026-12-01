@@ -42,3 +42,8 @@ Basta aprire `index.html`. Per usare il codice di `motore.js` da Node, caricare 
 ## Passo successivo previsto
 
 Trasformare eventi, ordini e finali da funzioni a dati semplici, così che una nuova unità richieda solo di compilare `contenuti.js` e sostituire la mappa.
+
+
+## Riuso in altri progetti
+
+[Inventario dei componenti riutilizzabili](docs/COMPONENTI-RIUTILIZZABILI.md): API, funzioni, applicazioni, dipendenze e limiti.
